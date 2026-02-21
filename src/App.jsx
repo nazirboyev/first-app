@@ -14,6 +14,7 @@ function App() {
         <a className='About' href="">About</a>
       </div>
      </div>
+     <h1 className="uzb">Mening Loyihalarim</h1>
     </>
   )
 }

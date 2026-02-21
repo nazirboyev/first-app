@@ -4,7 +4,23 @@
   height: 120px;
   background-color:beige;
   display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
 }
 .links{
-  
+  margin-left: 1450px;
+  font-size: 20px;
+}
+.Home{
+  margin-right: 50px;
+  color: black;
+  text-decoration: none;
+}
+.About{
+  color: black;
+  text-decoration: none;
+}
+.uzb{
+  margin-left: 40px;
 }
